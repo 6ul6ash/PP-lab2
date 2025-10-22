@@ -32,24 +32,24 @@ public class Main{
 
     public static void printByName(Product[] products, String name){
         for(Product p: products){
-            if(p.Name.equals(name)){
-                System.out.println(p);
+            if(p.getName().equals(name)){
+                System.out.println(p.toString());
             }
         }
     }
 
     public static void printByPrice(Product[] products, int price, String name){
         for(Product p: products){
-            if(p.Price < price && p.Name.equals(name)){
-                System.out.println(p);
+            if(p.getPrice() < price && p.getName().equals(name)){
+                System.out.println(p.toString());
             }
         }
     }
 
     public static void printByDate(Product[] products, LocalDate date){
         for(Product p: products){
-            if(p.ExperationDate.isAfter(date)){
-                System.out.println(p);
+            if(p.getExpirationDate().isAfter(date)){
+                System.out.println(p.toString());
             }
         }
     }
